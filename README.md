@@ -21,6 +21,10 @@ Every run, the agent:
 
 ![Token detail view](site/screenshots/token-detail.png)
 
+## Demo video
+
+🎬 **94-second demo** (narration + live dashboard): [docs/tailsentinel-demo.mp4](docs/tailsentinel-demo.mp4) — also on YouTube (link added at submission time).
+
 ## How to run
 
 Requires Node.js 18+ (tested on Node 24). No build step, no paid dependencies, no API key required.
