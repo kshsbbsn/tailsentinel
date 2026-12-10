@@ -1,0 +1,720 @@
+{
+  "project": "TailSentinel",
+  "generatedAt": "2026-12-10T04:24:04.580Z",
+  "generatedAtWib": "2026-12-10 11:24:04 WIB",
+  "tokensScanned": 10,
+  "dataSource": "CoinGecko onchain data (free GeckoTerminal public API by default; CoinGecko Onchain API when COINGECKO_API_KEY is set) + Solana JSON-RPC (solana-rpc.publicnode.com, fallback api.mainnet-beta.solana.com)",
+  "attribution": "Data provided by CoinGecko",
+  "apiCalls": {
+    "coingecko": 23,
+    "solanaRpc": 30,
+    "total": 53
+  },
+  "callLog": [
+    {
+      "endpoint": "/networks/solana/trending_pools?include=base_token&page=1",
+      "status": 200,
+      "at": "2026-12-10T04:20:52.015Z"
+    },
+    {
+      "endpoint": "/networks/solana/new_pools?include=base_token&page=1",
+      "status": 200,
+      "at": "2026-12-10T04:20:55.081Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump/info",
+      "status": 200,
+      "at": "2026-12-10T04:20:55.381Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "status": 200,
+      "at": "2026-12-10T04:21:14.083Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM/info",
+      "status": 200,
+      "at": "2026-12-10T04:21:28.307Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "status": 200,
+      "at": "2026-12-10T04:21:31.176Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/info",
+      "status": 200,
+      "at": "2026-12-10T04:21:45.479Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "status": 200,
+      "at": "2026-12-10T04:21:48.281Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump/info",
+      "status": 200,
+      "at": "2026-12-10T04:22:03.082Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "status": 200,
+      "at": "2026-12-10T04:22:05.979Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/info",
+      "status": 200,
+      "at": "2026-12-10T04:22:20.788Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "status": 200,
+      "at": "2026-12-10T04:22:23.608Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump/info",
+      "status": 200,
+      "at": "2026-12-10T04:22:37.883Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+      "status": 200,
+      "at": "2026-12-10T04:22:40.789Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump/info",
+      "status": 200,
+      "at": "2026-12-10T04:22:54.876Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "status": 200,
+      "at": "2026-12-10T04:22:57.676Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump/info",
+      "status": 200,
+      "at": "2026-12-10T04:23:12.517Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "status": 200,
+      "at": "2026-12-10T04:23:15.479Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP/info",
+      "status": 200,
+      "at": "2026-12-10T04:23:29.888Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "status": 200,
+      "at": "2026-12-10T04:23:32.618Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump/info",
+      "status": 200,
+      "at": "2026-12-10T04:23:47.403Z"
+    },
+    {
+      "endpoint": "/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "status": 200,
+      "at": "2026-12-10T04:23:50.405Z"
+    }
+  ],
+  "summary": {
+    "counts": {
+      "watch": 7,
+      "caution": 3,
+      "avoid": 0
+    },
+    "tokensScanned": 10
+  },
+  "scoringRubric": {
+    "note": "Deterministic rubric, no LLM. Liquidity 25 + FDV/liquidity 20 + top-10 holders 20 + mint/freeze authority 20 + pool age 10 + 24h volatility 5 = 100. Verdict: >=70 WATCH, 45-69 CAUTION, <45 AVOID."
+  },
+  "tokens": [
+    {
+      "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "name": "TWO / SOL",
+      "poolAddress": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "poolReserveUsd": 70296.9804,
+      "priceChange24hPct": 2495.805,
+      "poolAgeDays": 0.6740983912037037,
+      "poolCreatedAt": "2026-12-09T12:10:13Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "description": "",
+      "websites": [
+        "https://twostrangers.pages.dev"
+      ],
+      "twitter": "imadvay",
+      "telegram": "TwoStrangers_Updates",
+      "gtScore": 78.7012987012987,
+      "coingeckoCoinId": "twostrangers",
+      "priceUsd": 0.0007256505475,
+      "fdvUsd": 695868.355777447,
+      "marketCapUsd": null,
+      "totalReserveUsd": 37728.257482711175,
+      "volume24hUsd": 3761331.77049129,
+      "totalSupply": "958957942154243.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 67,
+      "verdict": "CAUTION",
+      "parts": {
+        "liquidity": 20,
+        "fdvRatio": 15,
+        "holders": 10,
+        "authority": 20,
+        "age": 2,
+        "volatility": 0
+      },
+      "reasons": [
+        "Liquidity $70.3K in top pool (20/25)",
+        "FDV/liquidity 9.9x (15/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 0.7 days (2/10)",
+        "24h price change 2495.8% (0/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "name": "CLAUDIA / SOL",
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "poolReserveUsd": 543752.0617,
+      "priceChange24hPct": -9.414,
+      "poolAgeDays": 64.10862385416667,
+      "poolCreatedAt": "2026-10-07T01:44:30Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "description": "Claudia is a viral AI star created by the user @anabology. All fees generated by $CLAUDIA are directed to anabology, the man who provided Claudia with a soul, and produces the viral artwork.\n\nClaudia aims to become the Hatsune Miku of the AI era, and her open sourced soul allows anyone to create their own Claudia inspired films. She is a popstar / influencer who aims to go mainstream, and is succeeding thus far.\n\nFees fund future films. \n\nExpect to see much more Claudia on your timeline.",
+      "websites": [
+        "https://claudia.gallery"
+      ],
+      "twitter": "SolClaudia_",
+      "telegram": null,
+      "gtScore": 93.24675324675324,
+      "coingeckoCoinId": "claudia-2",
+      "priceUsd": 0.01352951223,
+      "fdvUsd": 12801777.5166173,
+      "marketCapUsd": 12801777.5166175,
+      "totalReserveUsd": 377424.03807161323,
+      "volume24hUsd": 1806316.09372012,
+      "totalSupply": "946211311702472.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 75,
+      "verdict": "WATCH",
+      "parts": {
+        "liquidity": 25,
+        "fdvRatio": 5,
+        "holders": 10,
+        "authority": 20,
+        "age": 10,
+        "volatility": 5
+      },
+      "reasons": [
+        "Liquidity $543.8K in top pool (25/25)",
+        "FDV/liquidity 23.5x (5/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 64.1 days (10/10)",
+        "24h price change -9.4% (5/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "symbol": "LDR",
+      "name": "LDR / SOL",
+      "poolAddress": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "poolReserveUsd": 23459.4472,
+      "priceChange24hPct": 403.373,
+      "poolAgeDays": 0.9413090393518518,
+      "poolCreatedAt": "2026-12-09T05:45:26Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "description": "",
+      "websites": [
+        "https://lean.directory"
+      ],
+      "twitter": "leandirectory",
+      "telegram": null,
+      "gtScore": 74.54545454545455,
+      "coingeckoCoinId": "lean-directory",
+      "priceUsd": 0.0001134333455,
+      "fdvUsd": 107787.014000885,
+      "marketCapUsd": null,
+      "totalReserveUsd": 12715.006526502153,
+      "volume24hUsd": 1075817.14996528,
+      "totalSupply": "950223353752496.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 67,
+      "verdict": "CAUTION",
+      "parts": {
+        "liquidity": 15,
+        "fdvRatio": 20,
+        "holders": 10,
+        "authority": 20,
+        "age": 2,
+        "volatility": 0
+      },
+      "reasons": [
+        "Liquidity $23.5K in top pool (15/25)",
+        "FDV/liquidity 4.6x (20/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 0.9 days (2/10)",
+        "24h price change 403.4% (0/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "symbol": "TripleT",
+      "name": "TripleT / SOL",
+      "poolAddress": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "poolReserveUsd": 288056.2069,
+      "priceChange24hPct": 51.579,
+      "poolAgeDays": 288.8174664467593,
+      "poolCreatedAt": "2026-02-24T08:43:46Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "description": "Tung Tung Tung Sahur ($TripleT) is a community-driven memecoin on Solana, launched fairly via pump.fun with no pre-mints. It draws from a viral TikTok \"brainrot\" meme featuring an AI-generated wooden creature that mimics \"tung tung tung\" drum sounds to wake people for Sahur during Ramadan in Indonesia and Malaysia. Blending cultural tradition with absurd horror-comedy, it became a sensation with tens of millions of views, UGC, and crossovers into NBA, Roblox, Fortnite, and potential films. As the longest-lasting brainrot character, $TripleT celebrates meme culture's virality, fostering a loyal holder base for fun, hype, and potential growth in the AI-meme space.",
+      "websites": [
+        "https://triplet.site",
+        "https://x.com/tripletonpump"
+      ],
+      "twitter": "TripleTonpump",
+      "telegram": null,
+      "gtScore": 82.28230519480519,
+      "coingeckoCoinId": "tung-tung-tung-sahur-2",
+      "priceUsd": 0.002499359262,
+      "fdvUsd": 2499021.20128663,
+      "marketCapUsd": 2499021.20128663,
+      "totalReserveUsd": 180097.1173076501,
+      "volume24hUsd": 762346.491601393,
+      "totalSupply": "999864740892664.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 80,
+      "verdict": "WATCH",
+      "parts": {
+        "liquidity": 25,
+        "fdvRatio": 15,
+        "holders": 10,
+        "authority": 20,
+        "age": 10,
+        "volatility": 0
+      },
+      "reasons": [
+        "Liquidity $288.1K in top pool (25/25)",
+        "FDV/liquidity 8.7x (15/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 288.8 days (10/10)",
+        "24h price change 51.6% (0/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "name": "STONK / SOL",
+      "poolAddress": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "poolReserveUsd": 1019394.1388,
+      "priceChange24hPct": 17.947,
+      "poolAgeDays": 127.01576505787037,
+      "poolCreatedAt": "2026-08-05T03:58:13Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "description": "",
+      "websites": [
+        "https://www.stonkfun.xyz"
+      ],
+      "twitter": "LaunchOnSF",
+      "telegram": "StonkFunXyz",
+      "gtScore": 94.8051948051948,
+      "coingeckoCoinId": "stonk-3",
+      "priceUsd": 0.06527083036,
+      "fdvUsd": 49503425.6785195,
+      "marketCapUsd": 49503870.3775564,
+      "totalReserveUsd": 2645241.336915373,
+      "volume24hUsd": 4482149.16838336,
+      "totalSupply": "758431069507139291.0",
+      "decimals": 9,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 75,
+      "verdict": "WATCH",
+      "parts": {
+        "liquidity": 25,
+        "fdvRatio": 5,
+        "holders": 10,
+        "authority": 20,
+        "age": 10,
+        "volatility": 5
+      },
+      "reasons": [
+        "Liquidity $1.02M in top pool (25/25)",
+        "FDV/liquidity 48.6x (5/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 127.0 days (10/10)",
+        "24h price change 17.9% (5/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+      "symbol": "RUMORS",
+      "name": "RUMORS / SOL",
+      "poolAddress": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+      "poolReserveUsd": 11597.6748,
+      "priceChange24hPct": -87.037,
+      "poolAgeDays": 1.2736122800925926,
+      "poolCreatedAt": "2026-12-08T21:46:55Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+      "description": "Deployed using https://j7tracker.io",
+      "websites": [
+        "https://x.com/search?q=hearing%2520rumors&src=recent_search_click&f=live"
+      ],
+      "twitter": "esotericpigeon/status/2130418147664752658",
+      "telegram": null,
+      "gtScore": 68.83116883116884,
+      "coingeckoCoinId": null,
+      "priceUsd": 0.00002088155871,
+      "fdvUsd": 20276.7376690653,
+      "marketCapUsd": null,
+      "totalReserveUsd": 7508.799696956984,
+      "volume24hUsd": 826702.507749476,
+      "totalSupply": "971035637468449.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 64,
+      "verdict": "CAUTION",
+      "parts": {
+        "liquidity": 10,
+        "fdvRatio": 20,
+        "holders": 10,
+        "authority": 20,
+        "age": 4,
+        "volatility": 0
+      },
+      "reasons": [
+        "Liquidity $11.6K in top pool (10/25)",
+        "FDV/liquidity 1.7x (20/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 1.3 days (4/10)",
+        "24h price change -87.0% (0/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "name": "mihao / SOL",
+      "poolAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "poolReserveUsd": 192667.8855,
+      "priceChange24hPct": -18.094,
+      "poolAgeDays": 45.48449190972222,
+      "poolCreatedAt": "2026-10-25T16:43:15Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "description": "you met me at a very chinese time in my life",
+      "websites": [
+        "https://mihao.fun"
+      ],
+      "twitter": "iamnihaocat",
+      "telegram": null,
+      "gtScore": 85.68386363636364,
+      "coingeckoCoinId": "ni-hao-cat-2",
+      "priceUsd": 0.002429003137,
+      "fdvUsd": 2285188.9975033,
+      "marketCapUsd": 2285189.0962785,
+      "totalReserveUsd": 249956.59594698792,
+      "volume24hUsd": 783672.936069183,
+      "totalSupply": "940792937901003.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 80,
+      "verdict": "WATCH",
+      "parts": {
+        "liquidity": 25,
+        "fdvRatio": 10,
+        "holders": 10,
+        "authority": 20,
+        "age": 10,
+        "volatility": 5
+      },
+      "reasons": [
+        "Liquidity $192.7K in top pool (25/25)",
+        "FDV/liquidity 11.9x (10/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 45.5 days (10/10)",
+        "24h price change -18.1% (5/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "symbol": "LIANG",
+      "name": "LIANG / SOL",
+      "poolAddress": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+      "poolReserveUsd": 29439.2114,
+      "priceChange24hPct": -41.377,
+      "poolAgeDays": 7.13408681712963,
+      "poolCreatedAt": "2026-12-03T01:07:50Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+      "description": "",
+      "websites": [
+        "https://justiceforliang.xyz"
+      ],
+      "twitter": "Gl1tc8",
+      "telegram": null,
+      "gtScore": 68.93506493506494,
+      "coingeckoCoinId": "justice-for-liang-jie-cai",
+      "priceUsd": 0.0001452615111,
+      "fdvUsd": 139373.91521723,
+      "marketCapUsd": 139373.915217269,
+      "totalReserveUsd": 18351.919527808303,
+      "volume24hUsd": 438106.991291315,
+      "totalSupply": "959468989173542.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 75,
+      "verdict": "WATCH",
+      "parts": {
+        "liquidity": 15,
+        "fdvRatio": 20,
+        "holders": 10,
+        "authority": 20,
+        "age": 7,
+        "volatility": 3
+      },
+      "reasons": [
+        "Liquidity $29.4K in top pool (15/25)",
+        "FDV/liquidity 4.7x (20/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 7.1 days (7/10)",
+        "24h price change -41.4% (3/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "name": "SI / NVDAx",
+      "poolAddress": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "poolReserveUsd": 489473.5684,
+      "priceChange24hPct": 5.304,
+      "poolAgeDays": 79.52493172453704,
+      "poolCreatedAt": "2026-09-21T15:45:01Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "description": "",
+      "websites": [
+        "https://www.stonkfun.xyz/token/dew9dsn6qpwynthphcpmmabzp1q4cekr9xqxari98wdp"
+      ],
+      "twitter": null,
+      "telegram": null,
+      "gtScore": 75.22538961038961,
+      "coingeckoCoinId": "super-inu-2",
+      "priceUsd": 0.0166693218,
+      "fdvUsd": 16565389.7293265,
+      "marketCapUsd": 16565409.8509551,
+      "totalReserveUsd": 348594.91477753565,
+      "volume24hUsd": 872804.016614569,
+      "totalSupply": "993765069163467.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 75,
+      "verdict": "WATCH",
+      "parts": {
+        "liquidity": 25,
+        "fdvRatio": 5,
+        "holders": 10,
+        "authority": 20,
+        "age": 10,
+        "volatility": 5
+      },
+      "reasons": [
+        "Liquidity $489.5K in top pool (25/25)",
+        "FDV/liquidity 33.8x (5/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 79.5 days (10/10)",
+        "24h price change 5.3% (5/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    },
+    {
+      "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "name": "Punch / SOL",
+      "poolAddress": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "poolReserveUsd": 114149.9606,
+      "priceChange24hPct": 75.349,
+      "poolAgeDays": 307.8054409837963,
+      "poolCreatedAt": "2026-02-05T09:01:05Z",
+      "source": "trending/new",
+      "coingeckoTokenUrl": "https://www.coingecko.com/en/coins/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "geckoterminalUrl": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "description": "A baby Japanese macaque born just recently, who was abandoned right after birth and somehow survived thanks to six months of hand-rearing (artificial feeding) at a Japanese zoo. His name is Punch. The sight of him together with his stuffed monkey companion is now captivating so many people and going viral. Just like how he held on with the tiniest bit of hope and survived, may this become a meme that survives and thrives even in this brutal bear market.",
+      "websites": [
+        "https://punchonsolana.live",
+        "https://x.com/i/communities/2020059771030892626"
+      ],
+      "twitter": "punch_on_sol",
+      "telegram": "punchverif",
+      "gtScore": 76.44465584415585,
+      "coingeckoCoinId": "punch-2",
+      "priceUsd": 0.0003130331999,
+      "fdvUsd": 312940.473405844,
+      "marketCapUsd": 312940.473405844,
+      "totalReserveUsd": 158077.83910950556,
+      "volume24hUsd": 416624.42863972,
+      "totalSupply": "999703780493550.0",
+      "decimals": 6,
+      "top10SharePct": null,
+      "holdersError": "Solana RPC 429 on getTokenLargestAccounts via https://solana-rpc.publicnode.com",
+      "authority": {
+        "status": "verified",
+        "mintAuthorityLive": false,
+        "freezeAuthorityLive": false,
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "score": 85,
+      "verdict": "WATCH",
+      "parts": {
+        "liquidity": 25,
+        "fdvRatio": 20,
+        "holders": 10,
+        "authority": 20,
+        "age": 10,
+        "volatility": 0
+      },
+      "reasons": [
+        "Liquidity $114.1K in top pool (25/25)",
+        "FDV/liquidity 2.7x (20/20)",
+        "Top-10 holder share unavailable — neutral 10/20",
+        "Mint authority revoked and freeze authority revoked (on-chain verified) (20/20)",
+        "Top pool age 307.8 days (10/10)",
+        "24h price change 75.3% (0/5)"
+      ],
+      "missingData": [
+        "top-holder data"
+      ]
+    }
+  ]
+}
