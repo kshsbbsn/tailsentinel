@@ -1,0 +1,1 @@
+{"description":"TailSentinel — autonomous Solana long-tail risk-watch agent (Long Tail Hackathon, CoinGecko API x Superteam)","engines":{"node":">=18"},"license":"MIT","name":"tailsentinel","scripts":{"agent":"node agent/run.mjs","site":"npx --yes serve site -l 4173"},"type":"module","version":"1.0.0"}

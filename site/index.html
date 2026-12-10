@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailSentinel — Solana Long-Tail Risk Watch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo">🛡️</div>
+    <div>
+      <h1>TailSentinel</h1>
+      <p class="tagline">Autonomous Solana long-tail risk-watch agent — it screens newly-trending pools and writes a grounded risk briefing. It does not trade.</p>
+    </div>
+  </div>
+  <div class="meta" id="meta">Loading live briefing…</div>
+</header>
+
+<main>
+  <section class="summary" id="summary"></section>
+
+  <section class="how">
+    <h2>How it scores — deterministic rubric, no LLM</h2>
+    <p>Liquidity depth <b>25</b> + FDV/liquidity ratio <b>20</b> + top-10 holder share <b>20</b> + mint/freeze authority (verified on-chain) <b>20</b> + pool age <b>10</b> + 24h volatility <b>5</b> = <b>100</b>. Verdict: <span class="v watch">≥70 WATCH</span> · <span class="v caution">45–69 CAUTION</span> · <span class="v avoid">&lt;45 AVOID</span>. Every number comes from a live CoinGecko API response or a Solana JSON-RPC mint-account read — nothing is invented.</p>
+  </section>
+
+  <section class="filters">
+    <button data-f="ALL" class="active">All tokens</button>
+    <button data-f="WATCH">🟢 WATCH</button>
+    <button data-f="CAUTION">🟡 CAUTION</button>
+    <button data-f="AVOID">🔴 AVOID</button>
+    <span class="count" id="count"></span>
+  </section>
+
+  <section class="grid" id="grid"></section>
+
+  <section class="detail" id="detail" hidden></section>
+</main>
+
+<footer>
+  <p>Data provided by <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · On-chain data via Solana JSON-RPC · Built for the Long Tail Hackathon (Superteam Earn × CoinGecko), 1–15 Dec 2026 · <a href="https://github.com/kshsbbsn/tailsentinel" target="_blank" rel="noopener">Source on GitHub</a></p>
+  <p class="disclaimer">Not financial advice. TailSentinel screens risk signals; it never trades and never recommends buying anything.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
